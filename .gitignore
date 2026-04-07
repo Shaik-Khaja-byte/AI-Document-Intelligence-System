@@ -1,0 +1,45 @@
+# ── Environment ──────────────────────────────
+.env
+.env.local
+.env.production
+
+# ── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# ── Virtual Environment ─────────────────────
+venv/
+env/
+.venv/
+
+# ── FAISS Index Cache ────────────────────────
+faiss_index/
+faiss_cache/
+
+# ── Streamlit ────────────────────────────────
+.streamlit/
+
+# ── IDE ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────
+*.log
+logs/
+
+# ── Data (user uploads) ─────────────────────
+data/*.pdf
+!data/.gitkeep
